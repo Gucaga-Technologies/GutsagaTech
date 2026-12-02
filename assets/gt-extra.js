@@ -413,3 +413,25 @@
     else { alert(t); }
   });
 })();
+
+/* v55: contact form prefill from the book preview (?book=en|ru) */
+(function(){
+  var m=/[?&]book=(en|ru)/.exec(location.search); if(!m) return;
+  var t=document.querySelector('form[name="contact"] textarea[name="message"]'); if(!t||t.value) return;
+  t.value=m[1]==='ru'?'Хочу получить полную версию книги «Эволюция фармацевтического рынка» (на русском).':'I would like the full book "Evolution of the Pharmaceutical Market" (English edition).';
+})();
+
+/* v56: Our Story dropdown in the main menu (Partners, Gutsaga Consulting) */
+(function(){
+  var st=document.createElement('style'); st.textContent='@media(min-width:961px){.gtx-dd-panel.gtx-dd-story{grid-template-columns:1fr;min-width:230px}}'; document.head.appendChild(st);
+  document.querySelectorAll('a[href$="about-us/index.html"]').forEach(function(a){
+    var li=a.closest('li'); if(!li||li.classList.contains('gtx-dd')) return;
+    var base=a.getAttribute('href').replace(/about-us\/index\.html$/,'');
+    li.classList.add('gtx-dd');
+    var panel=document.createElement('div'); panel.className='gtx-dd-panel gtx-dd-story';
+    [['about-us/index.html','Our Story'],['partners/index.html','Partners'],['https://gutsaga.com/','Gutsaga Consulting ↗']].forEach(function(it){
+      var l=document.createElement('a'); l.href=/^https?:/.test(it[0])?it[0]:base+it[0]; l.textContent=it[1]; if(/^https?:/.test(it[0])) l.rel='noopener'; panel.appendChild(l);
+    });
+    li.appendChild(panel);
+  });
+})();

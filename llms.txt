@@ -29,15 +29,16 @@
 - [Value Calculator](https://gutsaga.tech/value-calculator/)
 - [Industries — 21 verticals](https://gutsaga.tech/industries/)
 - [Our Story — from TOC & Symphony to Horizon](https://gutsaga.tech/about-us/)
-- [Partners](https://gutsaga.tech/partners/)
+- [Partners — Gutsaga Consulting and regional implementation partners](https://gutsaga.tech/partners/)
 - [Free demo — reports on live data + diagnostic of history, up to 2 months](https://gutsaga.tech/demo/)
-- [Inventory management audit (paid, on site) — root causes of out-of-stocks and overstock](https://gutsaga.tech/audit/)
+- [Root Cause Audit (paid, on site), run by partner Gutsaga Consulting — root causes of out-of-stocks and overstock](https://gutsaga.tech/audit/)
+- [Gutsaga Consulting — partner for audits, consulting and training](https://gutsaga.com/)
 - [Contact](https://gutsaga.tech/contact/)
 
 ## Book by the founder
 - [Evolution of the Pharmaceutical Market — Serzas Gutsaga, 2nd edition (book page, 12-question self-check)](https://gutsaga.tech/en/evolution/)
-- [Read the book online — all 24 chapters](https://gutsaga.tech/en/evolution/read/)
-- [Читать книгу онлайн (русское веб-издание)](https://gutsaga.tech/ru/kniga/)
+- [Read the first 30 pages online (Part I and the opening of Part II); full book on request](https://gutsaga.tech/en/evolution/read/)
+- [Первые 30 страниц онлайн (русское веб-издание)](https://gutsaga.tech/ru/kniga/)
 - [Страница книги по-русски](https://gutsaga.tech/ru/evolution/)
 - [Книги Gutsaga](https://gutsaga.tech/ru/books/)
 

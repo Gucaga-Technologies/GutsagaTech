@@ -138,3 +138,19 @@ body.gr.gr-ru.gr-text>main{--ruz:calc(1.25 * var(--gr-fsn,1));zoom:var(--ruz);wi
 body.gr.gr-ru.gr-text main .source-page{width:auto!important;max-width:100%!important;height:auto!important;min-height:0!important;columns:auto!important;column-count:auto!important;padding:0 0 1.4em!important;margin:0 0 1.4em!important;border-bottom:1px solid #eef2f5}
 body.gr.gr-ru.gr-text main .source-page :is(p,li){line-height:1.55!important;columns:auto!important;column-count:auto!important}
 body.gr.gr-ru.gr-text main .source-page :is(div,section){columns:auto!important;column-count:auto!important}
+
+/* v55: free preview (pages 1-30) */
+.gtx-lock{max-width:620px;margin:8vh auto 12vh;padding:34px 36px;background:#fff;border:1px solid #dfe6ef;border-radius:16px;box-shadow:0 14px 40px rgba(0,29,43,.10);font-family:Poppins,Arial,sans-serif;color:#243b4d;text-align:left}
+.gtx-lock .gtx-lock-k{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0f8fb7}
+.gtx-lock h1{font-family:Poppins,Arial,sans-serif;font-size:1.5rem;line-height:1.25;color:#001D2B;margin:10px 0 14px}
+.gtx-lock p{font-size:1rem;line-height:1.6;margin:0 0 10px}
+.gtx-lock .gtx-lock-b{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px}
+.gtx-lock a.gtx-lock-cta{display:inline-block;background:#1AB4DF;color:#001D2B;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none}
+.gtx-lock a.gtx-lock-back{color:#0f8fb7;font-weight:600;text-decoration:none}
+body.gr-dark .gtx-lock{background:#13212c;border-color:#2a3b49;color:#d6e2ea}
+body.gr-dark .gtx-lock h1{color:#fff}
+.gr-side .gr-free{margin:0 0 14px;padding:10px 12px;border-radius:10px;background:rgba(26,180,223,.10);font-size:.82rem;line-height:1.45}
+.gr-side .gr-free a{display:inline;padding:0;color:#0f8fb7;font-weight:700}
+.gr-side a.lock span{opacity:.55}
+.gr-side a.lock:after{content:"";display:inline-block;width:11px;height:11px;margin-left:6px;vertical-align:-1px;opacity:.55;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23243b4d' stroke-width='2.4' stroke-linecap='round'%3E%3Crect x='4' y='11' width='16' height='10' rx='2'/%3E%3Cpath d='M8 11V7a4 4 0 0 1 8 0v4'/%3E%3C/svg%3E")}
+body.gr.gr-pages main>.gtx-lock.gtx-lock,body.gr.gr-text main>.gtx-lock.gtx-lock{position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip:auto!important;clip-path:none!important;margin:8vh auto 12vh!important;padding:34px 36px!important;border:1px solid #dfe6ef!important;white-space:normal!important}

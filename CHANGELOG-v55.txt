@@ -1,0 +1,37 @@
+v55 — built from v54
+
+1. Google Analytics (G-ZKFYBC05V7) works again
+   - The WordPress export had removed the tracking script; only the ID was left, in the wrong tag.
+   - Every page now has a small cookie banner (Accept / Decline). GA loads only after Accept
+     (same approach as gutsaga.com). The choice is remembered; "Cookie settings" in the footer reopens it.
+   - Russian pages show the banner in Russian.
+   - Events: generate_lead on email links and on form submissions (sent from the Thank-you page).
+   - New page /cookies/ (also in the sitemaps); footer: Cookies · Cookie settings.
+
+2. Online books: only pages 1–30 are free (EN /en/evolution/read/ and RU /ru/kniga/)
+   - Free: title page to the end of the Inventory Root Cause Audit tool (book p. 30).
+   - All later chapters are short pages with "Contact us about the full book" (links keep working).
+     Their page images, figures and search entries are removed from the site (about 78 MB less).
+   - Reader sidebar: "Free online: pages 1–30. Full book →", locked chapters marked.
+   - Contact form opens with the message pre-filled (?book=en / ?book=ru).
+   - Book page, RU book pages, homepage, Thank-you page, ai.html, llms.txt: wording updated;
+     Parts III–VI on the EN book page link to the contact page.
+
+3. Gutsaga Consulting presented as partner (gutsaga.com)
+   - Audit page: "Delivered by our partner — Gutsaga Consulting runs the audit", CTA "Discuss an audit".
+   - Partners page: new "Consulting partner" section; Alex (co-founder) and Ahmet (certified trainer) notes.
+   - Our Story: GC block updated, link to gutsaga.com.
+   - Footer (all pages): "Gutsaga Consulting ↗".
+   - Logos: assets/partners/gutsaga-consulting-logo*.svg
+
+4. News
+   - New: blog/pharmasupply-2026-brussels.html (GIRP PharmaSupply 2026, 4–5 Nov, Brussels; photos: GIRP)
+   - New: blog/bd-rowa-ispm-2026-modena.html (BD Rowa ISPM 2026, October, Modena)
+   - Blog index and homepage "Latest news" updated; sitemaps updated. Images in assets/news/.
+
+PARTNERS PAGE UPDATE (same V55)
+- partners/: people cards with photos — "People of Gutsaga Consulting" (Serzas, Alex, Ahmet)
+  and implementation partners (Oleh, Alex, Ahmet) with photos; "Your country? Become a partner" card.
+  Oleh Chubey shows initials until a photo is provided (assets/partners/oleh-chubey.webp).
+- Main menu: "Our Story" is now a dropdown — Our Story · Partners · Gutsaga Consulting ↗ (assets/gt-extra.js).
+- New: assets/partners/serzas-gutsaga.webp, alex-gutsaga.webp, ahmet-sennaroglu.webp (from gutsaga.com/network).
