@@ -1,6 +1,6 @@
 v55 — built from v54
 
-1. Google Analytics (G-ZKFYBC05V7) works again
+1. Google Analytics (G-HJQJ89CNPN) works again
    - The WordPress export had removed the tracking script; only the ID was left, in the wrong tag.
    - Every page now has a small cookie banner (Accept / Decline). GA loads only after Accept
      (same approach as gutsaga.com). The choice is remembered; "Cookie settings" in the footer reopens it.

@@ -1,0 +1,7 @@
+GUTSAGA.TECH — V56 (based on V55 + partners update)
+
+- Google Analytics: switched to the new GA4 property "gutsaga.tech"
+  (account "Gutsaga Technologies"), Measurement ID G-HJQJ89CNPN.
+  The old ID G-ZKFYBC05V7 belonged to a property nobody in the team could open.
+  172 pages + cookies page (cookie name now _ga_HJQJ89CNPN).
+- Nothing else changed. GA still loads only after a visitor clicks "Accept".
